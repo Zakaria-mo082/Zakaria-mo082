@@ -2,7 +2,6 @@
 
 <h2>👨‍💻 Cybersecurity / Networking  Projects:</h2>
 
-
 ### ☁️ Featured Project: Microsoft 365 & Entra ID Administration Lab
 Designed, deployed, and administered a cloud-only Microsoft 365 tenant simulating a small business environment for 20+ users. Demonstrates hands-on expertise in Microsoft Entra ID user provisioning, departmental group/Teams architecture, role-based access control (RBAC), and OneDrive administration. Executed real-world emergency account isolation controls, revoking active sessions, preserving user data, and deprovisioning licenses during offboarding procedures.
 
@@ -10,6 +9,12 @@ Designed, deployed, and administered a cloud-only Microsoft 365 tenant simulatin
 
 - <b> Microsoft365 Admin Lab 
 **[(PDF)](https://docs.google.com/document/d/1UjG5euFEnnxzX0TMxBxoxHbgAETYzBrTrUlvLaEnONg/edit?usp=sharing)**
+
+
+### 🌐 * Built a PowerShell automation workflow against the Jira Cloud REST API v3 to audit help desk tickets (ZIS-1, ZIS-3, ZIS-4, ZIS-5), check valid workflow transitions per issue type, and transition tickets with documented troubleshooting and terminal/Jira screenshots.
+
+https://github.com/Zakaria-mo082/Powershell-Ticket-Simulator
+
 
 
 
