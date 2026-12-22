@@ -11,7 +11,7 @@ Designed, deployed, and administered a cloud-only Microsoft 365 tenant simulatin
 **[(PDF)](https://docs.google.com/document/d/1UjG5euFEnnxzX0TMxBxoxHbgAETYzBrTrUlvLaEnONg/edit?usp=sharing)**
 
 
-### 🌐 * Built a PowerShell automation workflow against the Jira Cloud REST API v3 to audit help desk tickets (ZIS-1, ZIS-3, ZIS-4, ZIS-5), check valid workflow transitions per issue type, and transition tickets with documented troubleshooting and terminal/Jira screenshots.
+### 🌐 * Built a PowerShell automation workflow against the Jira Cloud REST API v3 to audit help desk tickets (TIK-1, TIK-3, TIK-4, TIK-5), check valid workflow transitions per issue type, and transition tickets with documented troubleshooting and terminal/Jira screenshots.
 
 https://github.com/Zakaria-mo082/Powershell-Ticket-Simulator
 
