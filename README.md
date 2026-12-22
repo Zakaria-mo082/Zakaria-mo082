@@ -14,7 +14,7 @@ Designed, deployed, and administered a cloud-only Microsoft 365 tenant simulatin
 Used PowerShell to set up users, groups and department folders with NTFS permissions on a Windows Server 2025 domain, and wrote a script that removes a user's department access and logs it.
 
 - **Key Tech:** PowerShell, Active Directory, NTFS/SMB Permissions, Windows Server 2025, VirtualBox
-- **[View the project](https://github.com/Zakaria-mo082/PowerShell--Active--Directory--Home--Lab)**
+- **[View the project](https://github.com/Zakaria-mo082/PowerShell--Active--Directory--Home--Lab.)**
 
 
 
