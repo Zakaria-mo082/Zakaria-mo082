@@ -10,12 +10,17 @@ Designed, deployed, and administered a cloud-only Microsoft 365 tenant simulatin
 - <b> Microsoft365 Admin Lab 
 **[(PDF)](https://docs.google.com/document/d/1UjG5euFEnnxzX0TMxBxoxHbgAETYzBrTrUlvLaEnONg/edit?usp=sharing)**
 
+### 🖥️ Featured Project: PowerShell Active Directory Home Lab
+Used PowerShell to set up users, groups and department folders with NTFS permissions on a Windows Server 2025 domain, and wrote a script that removes a user's department access and logs it.
+
+- **Key Tech:** PowerShell, Active Directory, NTFS/SMB Permissions, Windows Server 2025, VirtualBox
+- **[View the project](https://github.com/Zakaria-mo082/PowerShell--Active--Directory--Home--Lab)**
+
+
 
 ### 🌐 * Built a PowerShell automation workflow against the Jira Cloud REST API v3 to audit help desk tickets (TIK-1, TIK-3, TIK-4, TIK-5), check valid workflow transitions per issue type, and transition tickets with documented troubleshooting and terminal/Jira screenshots.
 
 https://github.com/Zakaria-mo082/Powershell-Ticket-Simulator
-
-
 
 
 
